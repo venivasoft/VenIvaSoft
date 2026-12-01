@@ -59,7 +59,7 @@ function Footer() {
               <div className="d-flex align-items-center gap-2 mb-4">
                 <Award size={18} className="text-warning" />
                 <span style={{ fontSize: '0.82rem', color: '#bae6fd', fontWeight: 600 }}>
-                  ISO 9001:2015 Certified IT Enterprise
+                  TIN : U620138TZ2026PTC040892
                 </span>
               </div>
 
@@ -150,15 +150,15 @@ function Footer() {
               <div className="d-flex flex-column gap-2" style={{ fontSize: '0.85rem', color: '#94a3b8' }}>
                 <div className="d-flex align-items-center gap-2">
                   <Phone size={14} className="text-info" />
-                  <span>+91 (080) 4920 1800</span>
+                  <span>+91 6381837162</span>
                 </div>
                 <div className="d-flex align-items-center gap-2">
                   <Mail size={14} className="text-info" />
-                  <span>contact@venivasoft.com</span>
+                  <span>info@venivasoft.com</span>
                 </div>
                 <div className="d-flex align-items-center gap-2">
                   <MapPin size={14} className="text-info" />
-                  <span>Bengaluru, Karnataka, India</span>
+                  <span>Spencer Compund, Dindigul - 624003, Tamil Nadu, India</span>
                 </div>
               </div>
 

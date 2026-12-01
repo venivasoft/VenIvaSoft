@@ -113,8 +113,7 @@ function Contact() {
                     <div>
                       <h6 className="fw-bold text-white mb-1">Corporate HQ & R&D Hub</h6>
                       <p className="mb-0 text-light opacity-85" style={{ fontSize: '0.88rem', lineHeight: '1.5' }}>
-                        Veniva Tech Tower, 4th Floor, Electronic City Phase 1,<br />
-                        Bengaluru, Karnataka 560100, India
+                        No 59/9, Near Kurinji Lodge,Spencer Compund, <br />Dindigul-624003
                       </p>
                     </div>
                   </div>
@@ -127,7 +126,7 @@ function Contact() {
                     <div>
                       <h6 className="fw-bold text-white mb-1">Direct Phone Support</h6>
                       <p className="mb-0 text-light opacity-85" style={{ fontSize: '0.88rem' }}>
-                        <a href="tel:+918049201800" className="text-white text-decoration-none">+91 (080) 4920 1800</a> <br />
+                        6381837162
                         <a href="tel:+919845012345" className="text-white text-decoration-none">+91 98450 12345</a>
                       </p>
                     </div>
@@ -141,8 +140,8 @@ function Contact() {
                     <div>
                       <h6 className="fw-bold text-white mb-1">Electronic Inquiries</h6>
                       <p className="mb-0 text-light opacity-85" style={{ fontSize: '0.88rem' }}>
-                        <a href="mailto:contact@venivasoft.com" className="text-white text-decoration-none">contact@venivasoft.com</a> <br />
-                        <a href="mailto:rfp@venivasoft.com" className="text-white text-decoration-none">rfp@venivasoft.com</a>
+                        <a href="mailto:info@venivasoft.com" className="text-white text-decoration-none">info@venivasoft.com</a> <br />
+                        <a href="mailto:hr@venivasoft.com" className="text-white text-decoration-none">hr@venivasoft.com</a>
                       </p>
                     </div>
                   </div>

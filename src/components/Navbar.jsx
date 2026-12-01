@@ -53,24 +53,24 @@ function Navbar() {
           <div className="d-flex align-items-center gap-3">
             <span className="d-flex align-items-center gap-1">
               <Award size={14} className="text-warning" />
-              <span>ISO 9001:2015 Certified IT Enterprise</span>
+              <span>TIN : U620138TZ2026PTC040892</span>
             </span>
             <span className="topbar-divider"></span>
             <span className="d-flex align-items-center gap-1">
               <MapPin size={13} style={{ color: '#bae6fd' }} />
-              <span>Bengaluru Tech Corridor & Global Hubs</span>
+              <span>Spencer Compund, Dindigul - 624003</span>
             </span>
           </div>
 
           <div className="d-flex align-items-center gap-3">
-            <a href="tel:+918049201800" className="d-flex align-items-center gap-1">
+            <a href="tel:+916381837162" className="d-flex align-items-center gap-1">
               <Phone size={13} style={{ color: '#bae6fd' }} />
-              <span>+91 (080) 4920 1800</span>
+              <span>+91 6381837162</span>
             </a>
             <span className="topbar-divider"></span>
-            <a href="mailto:contact@venivasoft.com" className="d-flex align-items-center gap-1">
+            <a href="mailto:info@venivasoft.com" className="d-flex align-items-center gap-1">
               <Mail size={13} style={{ color: '#bae6fd' }} />
-              <span>contact@venivasoft.com</span>
+              <span>info@venivasoft.com</span>
             </a>
             <span className="topbar-divider"></span>
             <span className="d-flex align-items-center gap-1 text-light opacity-75">
